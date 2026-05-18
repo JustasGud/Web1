@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE student SYSTEM "student.dtd">
+<student id="1001">
+    <firstName>John</firstName>
+    <lastName>Miller</lastName>
+    <age>21</age>
+    <averageGrade>9.2</averageGrade>
+    <active>true</active>
+    <gender>M</gender>
+    <subjects>
+        <subject><code>SUB001</code><title>Mathematics</title><credits>6</credits><grade>9.5</grade><mandatory>true</mandatory></subject>
+        <subject><code>SUB002</code><title>Physics</title><credits>5</credits><grade>8.7</grade><mandatory>true</mandatory></subject>
+        <subject><code>SUB003</code><title>Chemistry</title><credits>5</credits><grade>8.9</grade><mandatory>true</mandatory></subject>
+        <subject><code>SUB004</code><title>Biology</title><credits>4</credits><grade>9.1</grade><mandatory>false</mandatory></subject>
+        <subject><code>SUB005</code><title>History</title><credits>3</credits><grade>8.4</grade><mandatory>false</mandatory></subject>
+        <subject><code>SUB006</code><title>Programming</title><credits>7</credits><grade>10.0</grade><mandatory>true</mandatory></subject>
+        <subject><code>SUB007</code><title>Databases</title><credits>6</credits><grade>9.8</grade><mandatory>true</mandatory></subject>
+        <subject><code>SUB008</code><title>Web Services</title><credits>5</credits><grade>9.6</grade><mandatory>true</mandatory></subject>
+        <subject><code>SUB009</code><title>English</title><credits>3</credits><grade>8.8</grade><mandatory>false</mandatory></subject>
+        <subject><code>SUB010</code><title>Software Testing</title><credits>4</credits><grade>9.2</grade><mandatory>true</mandatory></subject>
+    </subjects>
+</student>
